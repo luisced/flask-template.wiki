@@ -30,3 +30,18 @@
 * To verify that Docker was installed correctly, run the following command:
 
 * `docker --version`
+
+
+### Downloading Docker Desktop for Mac
+
+* Open your web browser and go to the official Docker website: https://www.docker.com/products/docker-desktop
+
+* Click on the "Download Docker Desktop for Mac" button.
+
+* Select the "Stable" option on the download page. This version is the most stable and recommended for new users.
+
+* Click on the downloaded installation file (for example, Docker.dmg) to mount the Docker Desktop disk image.
+
+* Double-click on the Docker Desktop installation file to start the installation process.
+
+* Follow the on-screen instructions to complete the installation.
